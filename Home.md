@@ -1,3 +1,5 @@
+[[お問い合わせ]]
+
 ## 各部名称
 ![](https://i.imgur.com/YoLcVZL.jpg)
 - **ボタン**<br>
